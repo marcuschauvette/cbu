@@ -1,0 +1,180 @@
+@import url('https://fonts.googleapis.com/css2?family=Rock+Salt&display=swap');
+@media (max-width: 900px) {
+  .main-grid {
+    grid-template-columns: 1.2fr 0.8fr;
+  }
+
+  .main-right {
+    max-width: 100%;
+  }
+}
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 9999;
+  background: #000; /* prevents transparency gaps */
+}
+main {
+    color: white;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+        background: #000000;
+    margin: 0;
+    padding: 0;
+}
+.navbar {
+    display: flex;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient( to right, #2b065c, #6a00ff, #2b065c);
+    top: 0;
+    z-index: 9999;
+    transition: box-shadow 0.2s ease;
+  padding: 0;
+  width: 100%;
+}
+.navbar:has(+ main) {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  justify-content: center;   /* center horizontally */
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+    display: flex;
+    margin: 0 20px;
+    font-family: 'Rock Salt', cursive;
+}
+.nav-links li img {
+    display: block;
+    height: 80px;
+    width: auto;
+}
+.nav-links a {
+  position: relative;
+  color: #fff;
+  text-decoration: none;
+  padding: 7px 10px;
+  display: inline-block;
+  font-size: 10px;
+    transition: 
+    color 0.25s ease,
+    transform 0.2s ease;
+}
+
+.nav-links a:hover {
+  color: #de4eff;
+}
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  left: 10px;
+  bottom: 4px;
+  height: 2px;
+  width: calc(100% - 20px);
+  background: #cf00ff;
+
+  transform: scaleX(0);
+  transform-origin: center;
+  transition: transform 0.25s ease;
+}
+
+.nav-links a:hover::after {
+  transform: scaleX(1);
+}
+.social-icons {
+    position: absolute;
+    right: 20px;
+    display: flex;
+    gap: 12px;
+}
+.social-icons img {
+    width: 50px;
+    height: 40px;
+    cursor: pointer;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+.social-icons img:hover {
+    transform: scale(1.2);
+    opacity: 0.8;
+    filter: brightness(0) invert(1); /* turns icon white */
+
+}
+main {
+    flex: 1;
+}
+.footer-icons img {
+    width: 50px;
+    height: 40px;
+    cursor: pointer;
+    transition: transform 0.2s ease, opacity 0.2s ease;
+    
+}
+.footer-icons img:hover {
+    transform: scale(1.1);
+    opacity: 0.8;
+    filter: brightness(0) invert(1); /* turns icon white */
+
+}
+.footer {
+    background: linear-gradient(
+    to right,
+        #2b065c,
+        #6a00ff,
+        #2b065c
+        );
+    padding: 10px;
+    text-align: center;
+    font-size: 12px;
+}
+.section {
+  min-height: 100vh;
+  box-sizing: border-box;
+  scroll-margin-top: 0; /* start here, adjust if needed */
+  padding: 0 20px 80px;
+}
+.section-title {
+  margin: 0;
+  padding-top: 20px;   /* breathing room under sticky header */
+  padding-bottom: 20px;
+  font-size: 16px;
+  color: #fff;
+    font-family: 'Rock Salt', cursive;
+
+}
+.section-content {
+  padding: 0 20px 80px;
+  color: #ffffff;
+}
+.main-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* left | right */
+  align-items: start;
+  gap: 40px;
+    max-width:1500px;
+    margin: 0 auto;
+  padding-top: 150px;
+  text-align: center;
+}
+
+.main-left {
+    display: flex;
+    justify-content: center;
+}
+
+.main-right {
+    text-align: left;
+  max-width: 520px;
+  font-size: 13px;
+    margin-left: 100px;
+}
